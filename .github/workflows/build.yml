@@ -1,0 +1,44 @@
+name: Build and run
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-2022
+    # Hosted runners may expose only the generic Windows OpenGL 1.1 driver.
+    # The developer verification script enables the real GPU test by default.
+    env:
+      SENTINEL_GPU_TESTS: "OFF"
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build both configurations, run CTest and compare traces
+        shell: cmd
+        run: call verify.cmd
+
+  portable:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [Debug, Release]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: >-
+          cmake -S . -B build
+          -DCMAKE_BUILD_TYPE=${{ matrix.mode }}
+          -DSENTINEL_BUILD_LAB=OFF
+          -DSENTINEL_BUILD_GL=OFF
+          -DBUILD_TESTING=ON
+          -DSENTINEL_WARNINGS_AS_ERRORS=ON
+      - run: cmake --build build --parallel 4
+      - run: ctest --test-dir build --output-on-failure --no-tests=error -j 4
+      - run: ./build/bin/SentinelCLI --ticks 900 --profile

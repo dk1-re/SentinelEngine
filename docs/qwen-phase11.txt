@@ -1,0 +1,4 @@
+model=qwen latency_ms=4964 answer=我是中继站维修无人机青羽，负责修复中继站和返回基地充电。
+model=qwen latency_ms=953 answer=建议执行「修复 B」，请确认。
+model=qwen latency_ms=999 answer=建议执行「恢复全站」，请确认。
+chat=1 single=1 all=1 powered=3 ticks=781 notes=4

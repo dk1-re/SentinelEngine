@@ -1,0 +1,7 @@
+map=relay07 gate=closed seed=7 queries=4096 found=3846 unreachable=250 expanded=353777 raw=102440 smoothed=13478 elapsed_ms=68.321
+map=relay07 gate=closed seed=7 queries=4096 found=3846 unreachable=250 expanded=353777 raw=102440 smoothed=13478 elapsed_ms=67.897
+map=relay07 gate=closed seed=7 queries=4096 found=3846 unreachable=250 expanded=353777 raw=102440 smoothed=13478 elapsed_ms=68.530
+map=relay07 gate=closed seed=7 queries=4096 found=3846 unreachable=250 expanded=353777 raw=102440 smoothed=13478 elapsed_ms=69.374
+map=relay07 gate=closed seed=7 queries=4096 found=3846 unreachable=250 expanded=353777 raw=102440 smoothed=13478 elapsed_ms=69.248
+map=relay07 gate=closed seed=7 queries=4096 found=3846 unreachable=250 expanded=353777 raw=102440 smoothed=13478 elapsed_ms=69.483
+map=relay07 gate=closed seed=7 queries=4096 found=3846 unreachable=250 expanded=353777 raw=102440 smoothed=13478 elapsed_ms=68.606

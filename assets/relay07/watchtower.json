@@ -1,0 +1,291 @@
+{
+  "behavior": [
+    {
+      "id": 1,
+      "type": "selector",
+      "xy": [460, 0]
+    },
+    {
+      "check": "confirmed",
+      "enabled": true,
+      "id": 2,
+      "next": 3,
+      "threshold": 8,
+      "type": "condition",
+      "xy": [0, 84]
+    },
+    {
+      "id": 3,
+      "task": "track",
+      "type": "action",
+      "xy": [0, 168]
+    },
+    {
+      "type": "condition",
+      "id": 12,
+      "check": "evidence",
+      "enabled": true,
+      "threshold": 10,
+      "next": 13,
+      "xy": [184, 84]
+    },
+    {
+      "type": "action",
+      "id": 13,
+      "task": "scan",
+      "xy": [184, 168]
+    },
+    {
+      "check": "assigned",
+      "enabled": true,
+      "id": 4,
+      "next": 5,
+      "threshold": 8,
+      "type": "condition",
+      "xy": [368, 84]
+    },
+    {
+      "id": 5,
+      "task": "support",
+      "type": "action",
+      "xy": [368, 168]
+    },
+    {
+      "check": "lost",
+      "enabled": true,
+      "id": 6,
+      "next": 7,
+      "threshold": 8,
+      "type": "condition",
+      "xy": [552, 84]
+    },
+    {
+      "id": 7,
+      "task": "search",
+      "type": "action",
+      "xy": [552, 168]
+    },
+    {
+      "check": "noise",
+      "enabled": true,
+      "id": 8,
+      "next": 9,
+      "threshold": 8,
+      "type": "condition",
+      "xy": [736, 84]
+    },
+    {
+      "id": 9,
+      "task": "investigate",
+      "type": "action",
+      "xy": [736, 168]
+    },
+    {
+      "check": "always",
+      "enabled": true,
+      "id": 10,
+      "next": 11,
+      "threshold": 8,
+      "type": "condition",
+      "xy": [920, 84]
+    },
+    {
+      "id": 11,
+      "task": "patrol",
+      "type": "action",
+      "xy": [920, 168]
+    }
+  ],
+  "blocks": [
+    {
+      "height": 1.55,
+      "kind": "plant",
+      "max": [-5.65, -2.4],
+      "min": [-10.55, -4.9],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.28,
+      "kind": "crate",
+      "max": [-4.35, -6.15],
+      "min": [-5.85, -7.65],
+      "quarterTurns": 1
+    },
+    {
+      "height": 2.25,
+      "kind": "tower",
+      "max": [0.325, -3.275],
+      "min": [-3.325, -7.425],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.4,
+      "kind": "cargo",
+      "max": [6.6, -2.45],
+      "min": [2, -4.25],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.3,
+      "kind": "crate",
+      "max": [7.725, -5.825],
+      "min": [6.075, -7.475],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1,
+      "kind": "crate",
+      "max": [9.525, -5.825],
+      "min": [7.875, -7.475],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.5,
+      "kind": "crate",
+      "max": [9.95, -2.1],
+      "min": [8.25, -3.8],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.7,
+      "kind": "cargo",
+      "max": [-7.85, 7],
+      "min": [-13.15, 4.5],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.25,
+      "kind": "crate",
+      "max": [-6.425, 3.575],
+      "min": [-7.975, 2.025],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.7,
+      "kind": "plant",
+      "max": [-2.85, 6.775],
+      "min": [-5.35, 2.425],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.85,
+      "kind": "tower",
+      "max": [4.775, 6.975],
+      "min": [2.425, 2.425],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.35,
+      "kind": "plant",
+      "max": [11, 7],
+      "min": [6.3, 4.4],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.25,
+      "kind": "crate",
+      "max": [13.375, 7.075],
+      "min": [11.625, 5.325],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.45,
+      "kind": "divider",
+      "max": [15, -1.74],
+      "min": [11, -2.36],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.45,
+      "kind": "divider",
+      "max": [15, 2.36],
+      "min": [11, 1.74],
+      "quarterTurns": 0
+    }
+  ],
+  "format": "sentinel.scene",
+  "guards": [
+    {
+      "from": [-9, -0.5],
+      "heading": 1.38,
+      "period": 9,
+      "sensor": {
+        "confirm": 36,
+        "halfAngle": 0.54,
+        "range": 6.2,
+        "recall": 60,
+        "retain": 300,
+        "wallGain": 0.45
+      },
+      "speed": 1,
+      "to": [-3, -0.5]
+    },
+    {
+      "from": [2, 0.5],
+      "heading": -1.64,
+      "period": 11,
+      "sensor": {
+        "confirm": 32,
+        "halfAngle": 0.54,
+        "range": 5.3,
+        "recall": 60,
+        "retain": 300,
+        "wallGain": 0.45
+      },
+      "speed": 1.3,
+      "to": [8, 0.5]
+    },
+    {
+      "from": [-3, -8.1],
+      "heading": 0.25,
+      "period": 13,
+      "sensor": {
+        "confirm": 32,
+        "halfAngle": 0.54,
+        "range": 5.3,
+        "recall": 60,
+        "retain": 300,
+        "wallGain": 0.45
+      },
+      "speed": 1,
+      "to": [3, -8.1]
+    },
+    {
+      "from": [-10, 8.1],
+      "heading": -0.2,
+      "period": 10,
+      "sensor": {
+        "confirm": 32,
+        "halfAngle": 0.54,
+        "range": 5.3,
+        "recall": 60,
+        "retain": 300,
+        "wallGain": 0.45
+      },
+      "speed": 1,
+      "to": [-5, 8.1]
+    },
+    {
+      "from": [13.55, -4.1],
+      "to": [13.55, -7.8],
+      "heading": -2.85,
+      "period": 10,
+      "speed": 1.2,
+      "sensor": {
+        "range": 5.5,
+        "halfAngle": 0.67,
+        "confirm": 25,
+        "wallGain": 0.4,
+        "recall": 60,
+        "retain": 300
+      }
+    }
+  ],
+  "player": [-12.6, 0],
+  "relays": [
+    [-12, -6.1],
+    [0, 6.5],
+    [11.6, -6.2]
+  ],
+  "version": 1
+}

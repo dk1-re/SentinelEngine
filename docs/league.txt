@@ -1,0 +1,21 @@
+map=0 script=random steps=15 outcome=1 digest=10289986531749276246
+map=0 script=rush steps=13 outcome=1 digest=13798782877756199363
+map=0 script=keeper steps=13 outcome=1 digest=11922400333371567420
+map=0 script=duelist steps=14 outcome=1 digest=10222460511605405896
+map=1 script=random steps=15 outcome=1 digest=14160046552609638372
+map=1 script=rush steps=17 outcome=1 digest=12334560386558430732
+map=1 script=keeper steps=14 outcome=1 digest=17844940954613427801
+map=1 script=duelist steps=16 outcome=1 digest=15109933653031471795
+map=2 script=random steps=17 outcome=1 digest=17510227968759298665
+map=2 script=rush steps=12 outcome=2 digest=7595690340643552023
+map=2 script=keeper steps=14 outcome=1 digest=12320189169765646639
+map=2 script=duelist steps=14 outcome=1 digest=1583883749738854318
+map=3 script=random steps=16 outcome=1 digest=3384492678889114832
+map=3 script=rush steps=15 outcome=1 digest=10870574930574361629
+map=3 script=keeper steps=17 outcome=2 digest=12689649736525994334
+map=3 script=duelist steps=15 outcome=1 digest=16754833546298882951
+map=4 script=random steps=15 outcome=1 digest=9603957990361899438
+map=4 script=rush steps=17 outcome=1 digest=11234654455907191394
+map=4 script=keeper steps=15 outcome=1 digest=14205162496040933217
+map=4 script=duelist steps=14 outcome=1 digest=9085600925907211196
+games=20 turns=298 replay=verified

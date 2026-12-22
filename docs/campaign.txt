@@ -1,0 +1,5 @@
+model=kestrel joints=15 clips=5 vertices=3720 triangles=2136
+sector=1 result=won ticks=555 hp=140 core=180 kills=7 shots=36 attacks=6 plans=42 flanks=4 dodges=3 pulses=2 sparks=1219 score=2242 checksum=d88b8d9139021d07
+sector=2 result=won ticks=1800 hp=150 core=120 kills=12 shots=68 attacks=6 plans=54 flanks=2 dodges=1 pulses=2 sparks=1906 score=2570 checksum=d7748e3a11abbe8c
+sector=3 result=won ticks=655 hp=90 core=180 kills=5 shots=65 attacks=11 plans=52 flanks=7 dodges=4 pulses=2 sparks=1671 score=1917 checksum=553ddcf7236f4de
+campaign=complete

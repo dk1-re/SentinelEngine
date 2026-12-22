@@ -1,0 +1,6 @@
+plan=A>DOCK>B>C estimated_ticks=781 states=15
+tick=120 powered=1 battery=1 repairs=1 charges=0
+tick=264 powered=1 battery=2 repairs=1 charges=1
+tick=499 powered=2 battery=1 repairs=2 charges=1
+tick=781 powered=3 battery=0 repairs=3 charges=1
+partner=complete

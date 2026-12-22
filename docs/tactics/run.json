@@ -1,0 +1,22 @@
+{
+  "algorithm": "PPO",
+  "seed": 122721,
+  "batch": 64,
+  "horizon": 24,
+  "workers": 6,
+  "updates": 120,
+  "gamma": 0.97,
+  "gae_lambda": 0.92,
+  "clip": 0.2,
+  "lr": 0.0015,
+  "samples": 184320,
+  "ticks": 4396575,
+  "player_wins": 3026,
+  "enemy_wins": 225,
+  "timeouts": 0,
+  "torch": "2.16.0+cpu",
+  "numpy": "2.4.6",
+  "checked": 4096,
+  "identical": 4096,
+  "max_error": 3.5762786865234375e-07
+}

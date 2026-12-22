@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.png binary
+*.glb binary
+*.gz binary
+*.zip binary
+*.ppm binary
+*.policy -text
+*.csv -text whitespace=cr-at-eol
+third_party/** -text linguist-vendored

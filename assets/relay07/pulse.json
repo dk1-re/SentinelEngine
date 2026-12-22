@@ -1,0 +1,425 @@
+{
+  "behavior": [
+    {
+      "id": 1,
+      "type": "selector",
+      "xy": [
+        368,
+        0
+      ]
+    },
+    {
+      "check": "confirmed",
+      "enabled": true,
+      "id": 2,
+      "next": 3,
+      "threshold": 8,
+      "type": "condition",
+      "xy": [
+        0,
+        84
+      ]
+    },
+    {
+      "id": 3,
+      "task": "track",
+      "type": "action",
+      "xy": [
+        0,
+        168
+      ]
+    },
+    {
+      "check": "assigned",
+      "enabled": true,
+      "id": 4,
+      "next": 5,
+      "threshold": 8,
+      "type": "condition",
+      "xy": [
+        184,
+        84
+      ]
+    },
+    {
+      "id": 5,
+      "task": "support",
+      "type": "action",
+      "xy": [
+        184,
+        168
+      ]
+    },
+    {
+      "check": "lost",
+      "enabled": true,
+      "id": 6,
+      "next": 7,
+      "threshold": 8,
+      "type": "condition",
+      "xy": [
+        368,
+        84
+      ]
+    },
+    {
+      "id": 7,
+      "task": "search",
+      "type": "action",
+      "xy": [
+        368,
+        168
+      ]
+    },
+    {
+      "check": "noise",
+      "enabled": true,
+      "id": 8,
+      "next": 9,
+      "threshold": 8,
+      "type": "condition",
+      "xy": [
+        552,
+        84
+      ]
+    },
+    {
+      "id": 9,
+      "task": "investigate",
+      "type": "action",
+      "xy": [
+        552,
+        168
+      ]
+    },
+    {
+      "check": "always",
+      "enabled": true,
+      "id": 10,
+      "next": 11,
+      "threshold": 8,
+      "type": "condition",
+      "xy": [
+        736,
+        84
+      ]
+    },
+    {
+      "id": 11,
+      "task": "patrol",
+      "type": "action",
+      "xy": [
+        736,
+        168
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "height": 1.5499999523162842,
+      "kind": "plant",
+      "max": [
+        -5.65000057220459,
+        -2.4000000953674316
+      ],
+      "min": [
+        -10.550000190734863,
+        -4.900000095367432
+      ],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.2799999713897705,
+      "kind": "crate",
+      "max": [
+        -4.349999904632568,
+        -6.150000095367432
+      ],
+      "min": [
+        -5.849999904632568,
+        -7.650000095367432
+      ],
+      "quarterTurns": 0
+    },
+    {
+      "height": 2.25,
+      "kind": "tower",
+      "max": [
+        0.3250000476837158,
+        -3.2749998569488525
+      ],
+      "min": [
+        -3.325000047683716,
+        -7.425000190734863
+      ],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.399999976158142,
+      "kind": "cargo",
+      "max": [
+        6.600000381469727,
+        -2.4499998092651367
+      ],
+      "min": [
+        2.000000238418579,
+        -4.25
+      ],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.2999999523162842,
+      "kind": "crate",
+      "max": [
+        7.724999904632568,
+        -5.825000286102295
+      ],
+      "min": [
+        6.075000286102295,
+        -7.474999904632568
+      ],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1,
+      "kind": "crate",
+      "max": [
+        9.524999618530273,
+        -5.825000286102295
+      ],
+      "min": [
+        7.875,
+        -7.474999904632568
+      ],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.5,
+      "kind": "crate",
+      "max": [
+        9.950000762939453,
+        -2.0999999046325684
+      ],
+      "min": [
+        8.25,
+        -3.8000001907348633
+      ],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.7000000476837158,
+      "kind": "cargo",
+      "max": [
+        -7.849999904632568,
+        7
+      ],
+      "min": [
+        -13.149999618530273,
+        4.5
+      ],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.25,
+      "kind": "crate",
+      "max": [
+        -6.424999713897705,
+        3.5749998092651367
+      ],
+      "min": [
+        -7.974999904632568,
+        2.0250000953674316
+      ],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.7000000476837158,
+      "kind": "plant",
+      "max": [
+        -2.8499999046325684,
+        6.774999618530273
+      ],
+      "min": [
+        -5.349999904632568,
+        2.424999952316284
+      ],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.850000023841858,
+      "kind": "tower",
+      "max": [
+        4.774999618530273,
+        6.974999904632568
+      ],
+      "min": [
+        2.424999952316284,
+        2.424999713897705
+      ],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.350000023841858,
+      "kind": "plant",
+      "max": [
+        11,
+        7
+      ],
+      "min": [
+        6.299999713897705,
+        4.399999618530273
+      ],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.25,
+      "kind": "crate",
+      "max": [
+        13.375,
+        7.074999809265137
+      ],
+      "min": [
+        11.625,
+        5.324999809265137
+      ],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.4500000476837158,
+      "kind": "divider",
+      "max": [
+        15,
+        -1.7400000095367432
+      ],
+      "min": [
+        11,
+        -2.359999895095825
+      ],
+      "quarterTurns": 0
+    },
+    {
+      "height": 1.4500000476837158,
+      "kind": "divider",
+      "max": [
+        15,
+        2.359999895095825
+      ],
+      "min": [
+        11,
+        1.7400000095367432
+      ],
+      "quarterTurns": 0
+    }
+  ],
+  "format": "sentinel.scene",
+  "guards": [
+    {
+      "from": [
+        -9,
+        -0.5
+      ],
+      "heading": 1.3799999952316284,
+      "period": 9,
+      "sensor": {
+        "confirm": 32,
+        "halfAngle": 0.5400000214576721,
+        "range": 5.300000190734863,
+        "recall": 60,
+        "retain": 300,
+        "wallGain": 0.44999998807907104
+      },
+      "speed": 1,
+      "to": [
+        -3,
+        -0.5
+      ]
+    },
+    {
+      "from": [
+        2,
+        0.5
+      ],
+      "heading": -1.6399999856948853,
+      "period": 11,
+      "sensor": {
+        "confirm": 32,
+        "halfAngle": 0.5400000214576721,
+        "range": 5.300000190734863,
+        "recall": 60,
+        "retain": 300,
+        "wallGain": 0.44999998807907104
+      },
+      "speed": 1,
+      "to": [
+        8,
+        0.5
+      ]
+    },
+    {
+      "from": [
+        -3,
+        -8.100000381469727
+      ],
+      "heading": 0.25,
+      "period": 13,
+      "sensor": {
+        "confirm": 32,
+        "halfAngle": 0.5400000214576721,
+        "range": 5.300000190734863,
+        "recall": 60,
+        "retain": 300,
+        "wallGain": 0.44999998807907104
+      },
+      "speed": 1,
+      "to": [
+        3,
+        -8.100000381469727
+      ]
+    },
+    {
+      "from": [
+        -10,
+        8.100000381469727
+      ],
+      "heading": -0.20000000298023224,
+      "period": 10,
+      "sensor": {
+        "confirm": 32,
+        "halfAngle": 0.5400000214576721,
+        "range": 5.300000190734863,
+        "recall": 60,
+        "retain": 300,
+        "wallGain": 0.44999998807907104
+      },
+      "speed": 1,
+      "to": [
+        -5,
+        8.100000381469727
+      ]
+    }
+  ],
+  "player": [
+    -12.600000381469727,
+    0
+  ],
+  "relays": [
+    [
+      -12,
+      -6.099999904632568
+    ],
+    [
+      0,
+      6.5
+    ],
+    [
+      11.600000381469727,
+      -6.199999809265137
+    ]
+  ],
+  "version": 2,
+  "script": {
+    "language": "lua54",
+    "period": 120,
+    "source": "-- Pulse relay  /  60 Hz\nif tick == 1 then\n    emit(\"order\", 4)\nend\n\nif (tick - 1) % period == 0 then\n    local target = waves % 3 + 1\n    emit(\"pulse\", target, 14)\n    emit(\"award\", 50 + powered * 10)\nend\n\nif alert > 0.3 then\n    emit(\"pace\", 1.4, 0.50)\nelse\n    emit(\"pace\", 1.1, 0.85)\nend\n"
+  }
+}

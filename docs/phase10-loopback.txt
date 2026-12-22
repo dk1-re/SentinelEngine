@@ -1,0 +1,46 @@
+Windows x64 Release  /  UDP 127.0.0.1  /  profile 2  /  run cli
+host listening udp=56165 tick_hz=60 snapshot_hz=20 capacity=2
+host ready_mask=1 tick=0 boss=1680 skipped=0
+host ready_mask=3 tick=1 boss=1680 skipped=0
+host ready_mask=3 tick=259 boss=1680 skipped=0
+host ready_mask=3 tick=559 boss=822 skipped=0
+host ready_mask=3 tick=859 boss=33 skipped=0
+host ready_mask=1 tick=869 boss=0 skipped=0
+host ready_mask=0 tick=869 boss=0 skipped=0
+host result=won ticks=869 p1_damage=1583 p2_damage=1427 combos=68 rewinds=147 max_age=15 state_hash=b09e7136ac29f184
+pilot1 slot=2 profile=2 snapshots=246 stale=12 replays=3766 corrections=1 peak_error_m=1.28324 peak_pending=26 up_drop=97 down_drop=37 rtt_ms=185.462
+pilot1 result=won ticks=869 p1_damage=1583 p2_damage=1427 combos=68 rewinds=147 max_age=15 state_hash=b09e7136ac29f184
+pilot2 slot=1 profile=2 snapshots=243 stale=17 replays=3610 corrections=1 peak_error_m=0.0855544 peak_pending=27 up_drop=88 down_drop=41 rtt_ms=198.174
+pilot2 result=won ticks=869 p1_damage=1583 p2_damage=1427 combos=68 rewinds=147 max_age=15 state_hash=b09e7136ac29f184
+[PASS] Three processes matched.
+
+Windows x64 Release  /  UDP 127.0.0.1  /  profile 2  /  run gpu
+host listening udp=58736 tick_hz=60 snapshot_hz=20 capacity=2
+host ready_mask=1 tick=0 boss=1680 skipped=0
+host ready_mask=3 tick=1 boss=1680 skipped=0
+host ready_mask=3 tick=211 boss=1680 skipped=5
+host ready_mask=3 tick=511 boss=822 skipped=15
+host ready_mask=0 tick=784 boss=0 skipped=25
+host ready_mask=0 tick=784 boss=0 skipped=25
+host result=won ticks=784 p1_damage=1533 p2_damage=1477 combos=69 rewinds=141 max_age=15 state_hash=be894eda688558d6
+pilot1 slot=2 rendered=291 snapshots=230 replayed=3517 stale=6 peak_error_m=0.417014 GL_errors=0
+pilot1 result=won ticks=784 p1_damage=1533 p2_damage=1477 combos=69 rewinds=141 max_age=15 state_hash=be894eda688558d6
+pilot2 slot=1 rendered=292 snapshots=219 replayed=3208 stale=14 peak_error_m=0.42925 GL_errors=0
+pilot2 result=won ticks=784 p1_damage=1533 p2_damage=1477 combos=69 rewinds=141 max_age=15 state_hash=be894eda688558d6
+[PASS] Three processes matched.
+
+Windows x64 Release  /  UDP 127.0.0.1  /  profile 2  /  run gpu2
+host listening udp=61149 tick_hz=60 snapshot_hz=20 capacity=2
+host ready_mask=2 tick=0 boss=1680 skipped=0
+host ready_mask=3 tick=1 boss=1680 skipped=0
+host ready_mask=3 tick=263 boss=1680 skipped=0
+host ready_mask=3 tick=563 boss=822 skipped=0
+host ready_mask=1 tick=779 boss=0 skipped=5
+host ready_mask=0 tick=779 boss=0 skipped=5
+host ready_mask=0 tick=779 boss=0 skipped=5
+host result=won ticks=779 p1_damage=1517 p2_damage=1493 combos=72 rewinds=139 max_age=15 state_hash=2beab90b57306b62
+pilot1 slot=2 rendered=288 snapshots=222 replayed=3211 stale=10 peak_error_m=0.00136217 GL_errors=0
+pilot1 result=won ticks=779 p1_damage=1517 p2_damage=1493 combos=72 rewinds=139 max_age=15 state_hash=2beab90b57306b62
+pilot2 slot=1 rendered=289 snapshots=229 replayed=3367 stale=9 peak_error_m=0.42921 GL_errors=0
+pilot2 result=won ticks=779 p1_damage=1517 p2_damage=1493 combos=72 rewinds=139 max_age=15 state_hash=2beab90b57306b62
+[PASS] Three processes matched.

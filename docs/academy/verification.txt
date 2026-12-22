@@ -1,0 +1,6 @@
+initial.policy max_probability_error=5.9604645e-08 decisions=4096/4096
+middle.policy max_probability_error=7.7486038e-07 decisions=4096/4096
+final.policy max_probability_error=9.5367432e-07 decisions=4096/4096
+batch_reset=ok atomic_validation=ok zero_sum=ok
+gym_side=0 turns=12 outcome=2 check=passed
+gym_side=1 turns=19 outcome=1 check=passed

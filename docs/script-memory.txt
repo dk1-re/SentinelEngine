@@ -1,0 +1,3 @@
+context=new-table warmup=256 steps=100000 allocations=200000 before_bytes=12440 live_bytes=7600 peak_bytes=14640 denied=0 points=54280
+context=proxy warmup=256 steps=100000 allocations=0 before_bytes=7229 live_bytes=7229 peak_bytes=7758 denied=0 points=54280
+effects=identical

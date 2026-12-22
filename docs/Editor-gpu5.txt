@@ -1,0 +1,7 @@
+GPU Intel(R) UHD Graphics 770 | ImGui 1.91.9b
+viewport=1098x540 instances=1469 calls=7
+tick=128 agent=3 action=flank
+partner=ok plans=1 repairs=3 restored=yes utf8_input=ok confirm=ok
+hierarchy=ok pick_drag=ok graph_drag=ok rewire=ok invalid_blocked=ok undo=ok
+play=ok pause=ok step=ok tune=ok stop_restore=ok sample=ok resize=ok GL_errors=0
+prefab_drop=ok profiler=ok

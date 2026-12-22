@@ -1,0 +1,13 @@
+scenario=transfer seed=7 agents=256 hz=60
+step=60 builds=4 checks=470 neighbours=226 arrivals=0 checksum=4f5dde18cbf15200
+step=120 builds=8 checks=706 neighbours=348 arrivals=0 checksum=599ca6e5dcdeda18
+step=180 builds=9 checks=920 neighbours=440 arrivals=0 checksum=8a6743243237ea5e
+step=240 builds=13 checks=980 neighbours=526 arrivals=0 checksum=595ef6bf61ef52dc
+step=360 builds=13 checks=1288 neighbours=694 arrivals=6 checksum=f3ce60cd5a6ee7ad
+step=480 builds=13 checks=1422 neighbours=786 arrivals=20 checksum=11994f16ad73b611
+step=600 builds=13 checks=1240 neighbours=744 arrivals=65 checksum=3c504dc50dacd5c2
+step=720 builds=13 checks=1444 neighbours=846 arrivals=122 checksum=29cb075f42fe91bd
+step=840 builds=13 checks=1426 neighbours=864 arrivals=179 checksum=9c886bb8316ef4ff
+step=960 builds=13 checks=1726 neighbours=952 arrivals=222 checksum=f4fee5c19f51c997
+distinct_delivered=221
+transfer=complete

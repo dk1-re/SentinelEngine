@@ -1,0 +1,10 @@
+tick=1 revision=1 waves=1 last=1 score=50 powered=0 rejects=0 faults=0 investigations=0
+tick=240 revision=1 waves=2 last=2 score=110 powered=1 rejects=0 faults=0 investigations=0
+tick=241 revision=2 waves=3 last=1 score=230 powered=1 rejects=0 faults=0 investigations=0
+tick=341 revision=2 waves=4 last=3 score=350 powered=1 rejects=1 faults=0 investigations=0
+tick=491 revision=3 waves=7 last=3 score=710 powered=1 rejects=1 faults=0 investigations=2
+tick=520 revision=2 waves=7 last=3 score=710 powered=2 rejects=1 faults=1 investigations=2
+tick=621 revision=4 waves=9 last=1 score=990 powered=2 rejects=1 faults=1 investigations=3
+tick=781 revision=4 waves=10 last=1 score=1060 powered=3 rejects=1 faults=1 investigations=3
+tick=900 revision=4 waves=11 last=2 score=1140 powered=3 rejects=1 faults=1 investigations=4
+script=complete

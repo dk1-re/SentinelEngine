@@ -1,0 +1,17 @@
+step=30 units=512 shots=86 score=2/2 pool=20 digest=b0179faf10b613dc
+step=60 units=512 shots=208 score=17/16 pool=19 digest=6c26fc96cd518ccb
+step=90 units=512 shots=339 score=26/27 pool=38 digest=3be6898c1c2ee489
+step=120 units=512 shots=474 score=41/44 pool=33 digest=32b4ae9951121c73
+step=150 units=512 shots=617 score=55/56 pool=48 digest=1b9595b99621ccc1
+step=180 units=512 shots=766 score=70/72 pool=57 digest=8e377057b3476de1
+step=210 units=512 shots=895 score=83/85 pool=39 digest=d54b06f238c19afd
+step=240 units=512 shots=1049 score=97/99 pool=34 digest=de27917cf3d68864
+step=270 units=512 shots=1219 score=116/115 pool=33 digest=4a27e8a9723f6117
+step=300 units=512 shots=1377 score=130/132 pool=31 digest=ece0ef3adb7c822f
+step=330 units=512 shots=1543 score=146/146 pool=40 digest=43f45a0ef21c9e56
+step=360 units=512 shots=1704 score=159/163 pool=31 digest=a05db5e49b1c37ef
+step=390 units=512 shots=1858 score=176/178 pool=32 digest=57fe206efa27a15a
+step=420 units=512 shots=1987 score=190/190 pool=29 digest=7b60a2662114dd64
+step=450 units=512 shots=2095 score=198/200 pool=26 digest=7b5eed314f230eb1
+step=480 units=512 shots=2185 score=207/210 pool=19 digest=cb7cac11d06afcce
+battle=complete

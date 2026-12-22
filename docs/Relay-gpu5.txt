@@ -1,0 +1,7 @@
+GPU Intel(R) UHD Graphics 770 | 3.3.0 - Build 32.0.101.7088
+draw_calls=8 instances=1469 msaa=4 samples, shadow_min=0.310262 lit_pixels=51329
+ai_inspector=yes agents=4 grid=60x36 plans=8 step=129
+mission=complete powered=3 ticks=710 captures=0
+json_scene=loaded reset=retained authored_action=scan range=8
+partner_ui=yes proposal=B confirmed=yes memory=1
+normal_view=yes shadow_view=yes reload_rejected=yes old_frame_identical=yes recovered=yes resize=yes GL_errors=0

@@ -1,0 +1,3 @@
+mode,agents,workers,warmup,steps,median_ms,p95_ms,candidates_per_step,shots,kills,pool_peak,dropped,digest,match
+grid,4096,1,0,1800,2.1792,2.3868,519684,27672,5348,175,0,a8ad76f2df42cd20,yes
+parallel,4096,4,0,1800,0.6540,0.7295,519684,27672,5348,175,0,a8ad76f2df42cd20,yes

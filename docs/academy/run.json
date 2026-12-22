@@ -1,0 +1,17 @@
+{
+  "algorithm": "PPO",
+  "seed": 20261222,
+  "batch": 256,
+  "horizon": 32,
+  "updates": 180,
+  "gamma": 0.97,
+  "gae_lambda": 0.92,
+  "clip": 0.2,
+  "learning_rate": 0.001,
+  "transitions": 1474560,
+  "episodes": 101920,
+  "self_play": 36059,
+  "torch": "2.16.0+cpu",
+  "numpy": "2.4.6",
+  "seconds": 22.096
+}

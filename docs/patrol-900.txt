@@ -1,0 +1,10 @@
+Sentinel Engine 0.1 | Relay 07 | 60 Hz
+  # 61  S-01  signal  (420, 260)
+  #230  S-01  scanning  (420, 260)
+  #350  S-01  return  (420, 260)
+  #421  S-04  signal  (715, 310)
+  #451  S-04  reroute  (606, 431)
+  #451  S-03  signal  (130, 415)
+  #586  S-03  scanning  (130, 415)
+  #706  S-03  return  (130, 415)
+ticks=900 entities=4 events=24 commands=5 checksum=fc6bfb2b2c484657

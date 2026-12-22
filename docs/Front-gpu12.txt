@@ -1,0 +1,13 @@
+gpu=Intel(R) UHD Graphics 770 gl=3.3.0 - Build 32.0.101.7088
+pbr=ok lights=ok animation=ok rig=ok input=ok pause=ok tactics=ok
+sector=1 ticks=555 score=2242 calls=7 result=won
+sector=2 ticks=1800 score=2570 calls=7 result=won
+sector=3 ticks=655 score=1917 calls=7 result=won
+field_max=4096 far=3584 skin_bytes=387584
+cpu_gpu_skin=ok timers=ok field=512 visible=494 rejected=18 palettes=40 toggles=ok
+udp=ok prediction=ok snapshots=33 replays=160 interpolated=68
+arena=ok policy=ok paired=256 seek=ok agents=2
+recorded_actions=ok result_rebuilt=ok
+tactics=ok shadow=identical decisions=75 pilot_hp=130 core=30
+takeover=ok wrong_policy=fallback pause=stable
+retry=ok hangar=ok GL_errors=0 campaign=complete

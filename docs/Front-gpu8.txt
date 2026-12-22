@@ -1,0 +1,6 @@
+gpu=Intel(R) UHD Graphics 770 gl=3.3.0 - Build 32.0.101.7088
+pbr=ok lights=ok animation=ok rig=ok input=ok pause=ok tactics=ok
+sector=1 ticks=555 score=2242 calls=7 result=won
+sector=2 ticks=1800 score=2570 calls=7 result=won
+sector=3 ticks=655 score=1917 calls=7 result=won
+retry=ok hangar=ok GL_errors=0 campaign=complete

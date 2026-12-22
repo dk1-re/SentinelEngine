@@ -1,0 +1,23 @@
+Relay 07 | 4 agents | grid=60x36 walkable=1321 | fixed=60Hz
+   1 sound@1 1=investigate 2=patrol 3=patrol 4=patrol pilot=(-12.600,0.000) alert=0.000 captures=0 intel=(-7.100,0.000) age=0
+  40 sound@1 1=scan 2=patrol 3=patrol 4=patrol pilot=(-12.600,0.000) alert=0.000 captures=0 intel=(-7.100,0.000) age=39
+ 124 sight@1 1=track 2=intercept 3=flank 4=intercept pilot=(-9.080,0.000) alert=0.533 captures=0 intel=(-9.080,0.000) age=0
+ 137 sight@1 1=search 2=intercept 3=flank 4=intercept pilot=(-7.880,0.000) alert=0.722 captures=0 intel=(-8.180,0.000) age=1
+ 140 sight@1 1=scan 2=intercept 3=flank 4=intercept pilot=(-6.980,0.000) alert=0.687 captures=0 intel=(-8.180,0.000) age=4
+ 178 sight@1 1=search 2=search 3=search 4=search pilot=(-3.800,-0.080) alert=0.385 captures=0 intel=(-8.180,0.000) age=42
+ 186 sight@1 1=track 2=intercept 3=flank 4=intercept pilot=(-3.800,-0.720) alert=0.518 captures=0 intel=(-3.800,-0.720) age=0
+ 216 sight@1 1=search 2=intercept 3=flank 4=intercept pilot=(-12.600,-0.080) alert=0.000 captures=1 intel=(-3.800,-3.040) age=1
+ 257 sight@1 1=search 2=search 3=search 4=search pilot=(-12.600,-2.880) alert=0.000 captures=1 intel=(-3.800,-3.040) age=42
+ 277 sight@1 1=search 2=scan 3=search 4=search pilot=(-12.600,-2.880) alert=0.000 captures=1 intel=(-3.800,-3.040) age=62
+ 297 sight@1 1=search 2=scan 3=scan 4=search pilot=(-12.600,-2.880) alert=0.000 captures=1 intel=(-3.800,-3.040) age=82
+ 313 sight@1 1=scan 2=scan 3=scan 4=search pilot=(-12.600,-2.880) alert=0.000 captures=1 intel=(-3.800,-3.040) age=98
+ 347 sight@1 1=search 2=search 3=search 4=search pilot=(-12.600,-2.880) alert=0.000 captures=1 intel=(-3.800,-3.040) age=132
+ 413 sight@1 1=search 2=search 3=scan 4=search pilot=(-12.600,-2.880) alert=0.000 captures=1 intel=(-3.800,-3.040) age=198
+ 414 sight@1 1=search 2=scan 3=scan 4=search pilot=(-12.600,-2.880) alert=0.000 captures=1 intel=(-3.800,-3.040) age=199
+ 418 sight@1 1=search 2=scan 3=scan 4=scan pilot=(-12.600,-2.880) alert=0.000 captures=1 intel=(-3.800,-3.040) age=203
+ 437 sight@1 1=search 2=search 3=search 4=search pilot=(-12.600,-2.880) alert=0.000 captures=1 intel=(-3.800,-3.040) age=222
+ 510 sight@1 1=scan 2=search 3=search 4=search pilot=(-12.600,-2.880) alert=0.000 captures=1 intel=(-3.800,-3.040) age=295
+ 513 sight@1 1=scan 2=scan 3=search 4=search pilot=(-12.600,-2.880) alert=0.000 captures=1 intel=(-3.800,-3.040) age=298
+ 515 clear 1=patrol 2=patrol 3=patrol 4=patrol pilot=(-12.600,-2.880) alert=0.000 captures=1
+ticks=801 visual_samples=138 sound_responses=1 preemptions=37 plans=54 expanded=1276 failed=0 captures=1
+drill=complete
