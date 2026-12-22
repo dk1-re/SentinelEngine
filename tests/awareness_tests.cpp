@@ -104,7 +104,9 @@ TEST(Squad, OrdersAreIndependentOfAgentIterationAndHaveDistinctGoals) {
         EXPECT_EQ(b.order(order.id).duty,order.duty);
         EXPECT_EQ(b.order(order.id).goal,order.goal);
         for (const auto& other : a.orders()) {
-            if (order.id!=other.id) EXPECT_NE(order.goal,other.goal);
+            if (order.id!=other.id) {
+                EXPECT_NE(order.goal,other.goal);
+            }
         }
     }
 }

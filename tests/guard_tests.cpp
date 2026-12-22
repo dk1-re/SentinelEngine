@@ -44,7 +44,9 @@ TEST(Guards, ExerciseUsesRealInputsAndAllBehaviorBranches) {
             EXPECT_TRUE(game.space().overlaps(d.at,drone_radius).empty());
             EXPECT_TRUE(d.path);
             if (d.path.points.size()>2) ++paths_with_turns;
-            if (tick>1) EXPECT_LT(length(previous[id-1]-d.at),0.066f);
+            if (tick>1) {
+                EXPECT_LT(length(previous[id-1]-d.at),0.066f);
+            }
             for (unsigned k=1;k<id;++k) EXPECT_GE(length(d.at-guard(game,k).at),drone_radius*2);
             previous[id-1]=d.at;
         }

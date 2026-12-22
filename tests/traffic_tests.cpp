@@ -187,9 +187,15 @@ TEST(Traffic, NoStaticPenetrationsAndDeliveriesContinueAfterChangingCosts) {
     const auto& grid=run.grid();
     std::uint64_t deliveries=0;
     for (int i=0;i<960;++i) {
-        if (i==120) ASSERT_TRUE(run.avoid(Vec{0,0}));
-        if (i==360) ASSERT_TRUE(run.move_pad(0,{5.1f,0}));
-        if (i==600) ASSERT_TRUE(run.avoid({}));
+        if (i==120) {
+            ASSERT_TRUE(run.avoid(Vec{0,0}));
+        }
+        if (i==360) {
+            ASSERT_TRUE(run.move_pad(0,{5.1f,0}));
+        }
+        if (i==600) {
+            ASSERT_TRUE(run.avoid({}));
+        }
         const auto metrics=run.step(Solver::indexed);
         deliveries=metrics.stats.deliveries;
         ASSERT_EQ(metrics.stats.unreachable,0u);

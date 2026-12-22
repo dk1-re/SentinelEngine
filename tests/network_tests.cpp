@@ -60,7 +60,9 @@ TEST(Transport,SeededDelayIsRepeatable) {
         for (auto q:{&x,&y}) q->push(i,{p1,{std::uint8_t(i)}},profiles[2]);
         auto a=x.pop(i),b=y.pop(i);
         ASSERT_EQ(bool(a),bool(b));
-        if (a) EXPECT_EQ(a->bytes,b->bytes);
+        if (a) {
+            EXPECT_EQ(a->bytes,b->bytes);
+        }
     }
     EXPECT_GT(x.counters().dropped,5u);
     EXPECT_LT(x.counters().dropped,70u);

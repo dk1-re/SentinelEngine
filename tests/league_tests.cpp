@@ -142,7 +142,11 @@ TEST(Policy,CheckpointsChooseLegalActionsWithNormalizedProbabilities) {
             auto& probs=prediction.probability;
             EXPECT_NEAR(std::accumulate(probs.begin(),probs.end(),0.f),1.f,1e-5f);
             EXPECT_TRUE(mask[prediction.action]);
-            for (int j=0;j<moves;++j) if (!mask[j]) EXPECT_EQ(probs[j],0.f);
+            for (int j=0;j<moves;++j) {
+                if (!mask[j]) {
+                    EXPECT_EQ(probs[j],0.f);
+                }
+            }
         }
     }
 }
